@@ -1,0 +1,13 @@
+{
+  "description": "冬柴 · 微信小游戏最小验证",
+  "compileType": "game",
+  "appid": "wxf2b4de89a4e1099c",
+  "projectname": "dongchai-mini",
+  "setting": {
+    "es6": false,
+    "enhance": false,
+    "postcss": false,
+    "minified": false,
+    "urlCheck": false
+  }
+}

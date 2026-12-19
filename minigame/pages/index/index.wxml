@@ -1,0 +1,25 @@
+<view class="page">
+  <view class="card">
+    <view class="title">冬柴</view>
+    <view class="subtitle">微信小游戏 · 预览提示页</view>
+
+    <view class="divider"></view>
+
+    <view class="body">
+      <view class="line">这是一款使用 WebGL 与 WebAssembly 的 3D 小游戏。</view>
+      <view class="line">当前网页预览环境仅支持普通小程序页面，</view>
+      <view class="line">无法渲染小游戏的实时画面，因此这里用提示页代替。</view>
+    </view>
+
+    <view class="divider"></view>
+
+    <view class="body">
+      <view class="line strong">如何查看真正的游戏画面</view>
+      <view class="line">1. 在应用卡片预览底部点击「打开微信开发者工具」</view>
+      <view class="line">2. 在开发者工具中用模拟器或真机预览运行</view>
+      <view class="line">3. 发布后在微信里扫码即可正式游玩</view>
+    </view>
+
+    <view class="foot">游戏本体已在工程内，未做任何改动</view>
+  </view>
+</view>

@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.playwright-mcp/
+
+# 构建时重新生成（npm run build:mini）
+mini/test/maps.bin
+mini/test/rapier.wasm
